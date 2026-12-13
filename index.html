@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07191f">
+<title>OCCA — Occupancy-Controlled Cooling Automation</title>
+<meta name="description" content="OCCA adjusts your AC as people come and go. See how it responds to occupancy and humidity, and explore a metered test at Blue Star R&amp;D.">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<a href="#main" class="skip">Skip to content</a>
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top" aria-label="OCCA home"><img alt="" width="36" height="36" src="mark.svg">OCCA</a>
+<button id="menu" class="interactive" aria-expanded="false" aria-controls="nav">Menu<span></span></button>
+<nav id="nav" aria-label="Main">
+<a href="#prototype">Product</a><a href="#results">Testing</a><a href="#demo">How it works</a><a href="#business">For offices</a><a href="#team">Team</a>
+</nav>
+<div class="challenge"><span>Conrad Challenge</span> <b>2026–27</b></div>
+</div>
+</header>
+<main id="main">
+<section id="prototype" aria-label="OCCA v2 prototype">
+<div class="pin">
+<figure class="viewer">
+<div id="aura" aria-hidden="true"><div class="halo"></div><div class="halo"></div><div class="halo"></div></div>
+<div class="render">
+<div class="shadow"></div>
+<img id="still" width="960" height="1280" fetchpriority="high" src="occa-v2.jpg" alt="Wall-mounted OCCA v2 prototype with a camera on the left, blue screen on the right, a humidity sensor on top and two infrared emitters below the screen.">
+<canvas id="model" aria-label="Interactive 3D model of OCCA. Scroll to see the camera and infrared LEDs." role="img"></canvas>
+<svg id="focus" aria-hidden="true" viewBox="-100 -100 200 200"><circle r="91" fill="none" stroke="currentColor" stroke-width=".65" opacity=".6"/><path d="M-85 -35A92 92 0 0 1 -35 -85M35 -85A92 92 0 0 1 85 -35M85 35A92 92 0 0 1 35 85M-35 85A92 92 0 0 1 -85 35" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+</div>
+<figcaption><span>OCCA</span><span id="medium">Prototype photograph</span></figcaption>
+<div class="chapters" role="group" aria-label="Explore the prototype">
+<a href="#prototype" aria-current="step">Overview</a>
+<a href="#camera">Camera</a>
+<a href="#infrared">Infrared</a>
+</div>
+</figure>
+</div>
+<div class="wrap narrative">
+<div class="beat" id="overview">
+<div class="copy">
+<p class="eyebrow"><i></i>Occupancy-Controlled Cooling Automation</p>
+<h1>Cooling that<br><em>counts.</em></h1>
+<p class="lead">OCCA adjusts your AC settings based on occupancy and humidity to cool the room more efficiently.</p>
+<div class="actions">
+<a class="primary" href="#results">See the results</a>
+<a class="secondary" href="#lab"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path fill="currentColor" d="M10 7.8 16.6 12 10 16.2Z"/></svg>Try the demo</a>
+</div>
+<a href="#results" class="glance"><strong>36.4%</strong><span>less AC electricity in one metered test<small>1.74 kWh saved in four hours · Blue Star R&amp;D</small></span></a>
+</div>
+</div>
+<div class="beat" id="camera">
+<div class="copy">
+<p class="eyebrow"><i></i>Wide-angle camera</p>
+<h2>How many people<br>are <em>still here?</em></h2>
+<p class="lead">Six people start a meeting. Four leave early. OCCA uses a wide-angle camera to count the two who stay and adjust the cooling for them.</p>
+<div class="aside"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 12V3H11M25 3H34V12M34 24V33H25M11 33H2V24"/><circle cx="18" cy="14" r="5"/><path d="M9 28Q10 20 18 20T27 28"/></svg><span>OCCA processes images on the device without saving them. No internet connection required.</span></div>
+</div>
+</div>
+<div class="beat" id="infrared">
+<div class="copy">
+<p class="eyebrow"><i></i>Infrared emitters</p>
+<h2>Two LEDs.<br><em>One command.</em></h2>
+<p class="lead">As people arrive, OCCA lowers the temperature setting. As they leave, it raises it again. Two infrared LEDs send each change to your AC just like a remote.</p>
+<div class="aside"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 10H34V25H2ZM6 20H30M9 29L6 33M18 29V34M27 29L30 33M26 15H29"/></svg><span>The existing AC stays in place. No rewiring or replacement.</span></div>
+<a href="#results" class="primary">See the test results</a>
+</div>
+</div>
+</div>
+</section>
+<section id="results" aria-labelledby="test-title">
+<div class="wrap">
+<p class="eyebrow"><i></i>Test results</p>
+<h2 id="test-title">Two tests at Blue Star R&amp;D.</h2>
+<article class="finding" aria-label="Metered comparison on 24 September 2026">
+<div><p class="number">36.4<span>%</span></p>
+<p class="basis">less AC electricity in one metered comparison</p></div>
+<div class="context">
+<p class="stamp"><time datetime="2026-09-24">24 Sep 2026</time> <span>4 hours per run</span></p>
+<h3>Where did the savings come from?</h3>
+<p>The AC used <strong>1.74 kWh less</strong> with OCCA. Most of that difference came from the time the room sat empty, when OCCA switched the AC off.</p>
+</div></article>
+<details id="method"><summary>How we measured the difference</summary>
+<div class="records">
+<div><h3>Same room, same schedule</h3>
+<p>We repeated the same pattern of people entering and leaving in two consecutive four-hour runs at different times of day. We used one 1.5-ton inverter AC.</p></div>
+<div><h3>Both runs metered</h3>
+<p>Blue Star’s test record shows 4.78 kWh at a fixed 23°C and 3.04 kWh with OCCA. Dividing the 1.74 kWh difference by 4.78 kWh gives 36.4%.</p></div>
+<div><h3>What the number covers</h3>
+<p>The result covers AC electricity only, before OCCA’s own power use. This test didn’t isolate the effect of headcount adjustments or measure comfort. Savings will vary by room and usage.</p></div>
+</div>
+</details>
+</div>
+</section>
+
+<section id="demo" class="wrap duo" aria-labelledby="demo-title">
+<div class="text">
+<p class="eyebrow"><i></i>How it works</p>
+<h2 id="demo-title">One room.<br>Different crowds.</h2>
+<p>OCCA lowers the AC temperature setting as more people arrive, switches to DRY mode if humidity stays high, and turns the AC off when the room stays empty.</p>
+<ol class="process">
+<li><strong>Change the headcount.</strong> Try two people, then six. Watch the AC setting drop by two degrees as four more people join.</li>
+<li><strong>Raise the humidity.</strong> At 65% relative humidity or higher for ten minutes, OCCA switches to DRY mode.</li>
+<li><strong>Empty the room.</strong> OCCA waits three minutes before switching off, so a quick break won’t interrupt cooling.</li>
+</ol>
+</div>
+<figure id="lab" data-state="1">
+<figcaption><span>Who’s in the room?</span><small>Example settings</small></figcaption>
+<div class="states interactive" role="group" aria-label="Room occupancy"><button aria-pressed="false">Empty</button><button aria-pressed="true">2 people</button><button aria-pressed="false">6 people</button></div>
+<button id="humidity" class="interactive" type="button" aria-pressed="false"><svg aria-hidden="true" width="16" height="20" viewBox="0 0 16 20"><path d="M8 2C6 5 2 9 2 12a6 6 0 0 0 12 0C14 9 10 5 8 2Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>High humidity<span aria-hidden="true"></span></button>
+<svg id="room" viewBox="0 0 580 375" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="ground" x2="1" y2="1"><stop stop-color="#e9f5f4"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<linearGradient id="person" x2=".3" y2="1"><stop stop-color="#5dada8"/><stop offset="1" stop-color="#0c545b"/></linearGradient>
+<pattern id="tiles" width="96" height="48" patternUnits="userSpaceOnUse"><path d="M0 0 96 48M96 0 0 48" stroke="#d3e2e1" fill="none"/></pattern>
+<g id="chair">
+<ellipse cx="0" cy="18" rx="34" ry="16" fill="#7a9291" opacity=".13"/>
+<path d="M0 0V14M-17 19 16 8M18 19 -16 8" stroke="#7a9291" fill="none" stroke-width="4" stroke-linecap="round"/>
+<path d="M-28 -9 0 -24 29 -10 1 6Q-1 7 -5 5Z" fill="#b1c6c5" stroke="#8aa4a2"/>
+<path d="M-28 -12 0 -27 29 -13 1 3Z" fill="#deeaea"/>
+</g>
+<g id="backrest"><path d="M-28 -10 -32 -37Q-33 -45 -27 -42L-5 -31Q0 -28 0 -23L1 1Q-1 6 -6 3Z" fill="#9db5b4" stroke="#8fabaa"/><path d="M-29 -42 -25 -44 -3 -33Q3 -29 3 -22V1L0 3V-22Q0 -28 -5 -30Z" fill="#e1eded"/></g>
+<g id="guest">
+<path d="M-19 -12V-36C-19 -55 14 -59 18 -35L19 -15Q0 0 -19 -12" fill="url(#person)"/>
+<circle cy="-63" r="13.5" fill="url(#person)"/>
+<path d="M5 -42 13 -30 26 -32" stroke="#11676f" stroke-width="8" stroke-linecap="round" fill="none"/>
+</g>
+<g id="visitor"><use href="#guest" transform="scale(-1 1)"/></g>
+</defs>
+<path d="M19 223 281 92 561 232V243L299 374 19 234Z" fill="#bdd1d0"/>
+<path d="M19 223 281 92 561 232 299 363Z" fill="url(#ground)"/>
+<path d="M19 223 281 92 561 232 299 363Z" fill="url(#tiles)"/>
+<path d="M19 223V142L281 11V92Z" fill="#e2efee"/>
+<path d="M281 11 561 151V232L281 92Z" fill="#fbfdfd"/>
+<path d="M19 142 281 11 561 151" stroke="#bbd3d1" stroke-width="4" fill="none"/>
+<g transform="translate(43 144) skewY(-26.56)">
+<path d="M0 0H155V54H0Z" fill="#c7e3e1" stroke="#aac6c5" stroke-width="3"/>
+<path d="M30 0H55L22 54H0ZM95 0H105L74 54H64Z" fill="#e4f2f1"/>
+<path d="M51 0V54M105 0V54" stroke="white" stroke-width="4"/>
+</g>
+<g transform="translate(220 66) skewY(-26.56)"><rect width="33" height="16" rx="3" fill="#192628"/><circle cx="8" cy="8" r="4" fill="#6a8180"/><rect x="17" y="5" width="11" height="6" rx="1" fill="#84c6c2"/></g>
+<g transform="translate(372 70) skewY(26.56)">
+<path d="M0 0H114V29L105 39H-9V9Z" fill="#d1e1e0" stroke="#a3bbb9"/>
+<rect x="-9" y="9" width="114" height="30" rx="3" fill="#fff" stroke="#a6bdbc"/>
+<path d="M-5 31H100V37H-5Z" fill="#637674"/>
+<path d="M-5 33H100" stroke="#dcefee"/>
+<text id="unit-setting" x="49" y="27" font-family="monospace" font-size="19" text-anchor="middle" font-weight="700" fill="#07545a">25°C</text>
+<circle class="air" cx="94" cy="19" r="2.5" fill="#62b6b1"/>
+</g>
+<g class="air" fill="none" stroke-linecap="round">
+<path stroke="#21919c" stroke-width="2.4" stroke-dasharray="3 7" class="gust" d="M251 65 Q317 36 368 90"/>
+<path stroke="#acd8d6" stroke-width="18" opacity=".24" d="M373 118Q352 173 265 192M405 134Q378 191 285 218M437 150Q410 215 310 241"/>
+<path stroke="#22929d" stroke-width="2.5" stroke-dasharray="12 10.5" class="gust" d="M373 118Q352 173 265 192M405 134Q378 191 285 218M437 150Q410 215 310 241"/>
+</g>
+<g transform="translate(297 160)"><use href="#chair"/><use href="#backrest" transform="scale(-1 1)"/><use class="people" href="#visitor"/></g>
+<g transform="translate(369 196)"><use href="#chair"/><use href="#backrest" transform="scale(-1 1)"/><use class="people extra" href="#visitor"/></g>
+<g transform="translate(441 232)"><use href="#chair"/><use href="#backrest" transform="scale(-1 1)"/><use class="people extra" href="#visitor"/></g>
+<path d="M133 220 264 156 459 252 324 318Z" fill="#8ea6a5" opacity=".16"/>
+<path d="M172 185V222M257 145V181M415 225V260M326 271V309" fill="none" stroke="#7f9997" stroke-width="10"/>
+<path d="M145 178 260 121 436 209V220L321 277 145 189Z" fill="#c0d3d2" stroke="#9db7b5"/>
+<path d="M145 178 260 121 436 209 321 266Z" fill="white" stroke="#b7cccb"/>
+<path d="M321 266V277" stroke="#9db7b5"/>
+<path d="M260 174 292 190 320 176 289 161Z" fill="#c2d4d3"/><path d="M260 174 255 152 286 168 292 190Z" fill="#889f9d"/>
+<path d="M312 219 338 206 364 219 338 232Z" fill="#e2efef" stroke="#b1cfcd"/>
+<g transform="translate(135 234)"><use href="#chair"/><use class="people extra" href="#guest"/><use href="#backrest"/></g>
+<g transform="translate(207 270)"><use href="#chair"/><use class="people" href="#guest"/><use href="#backrest"/></g>
+<g transform="translate(279 306)"><use href="#chair"/><use class="people extra" href="#guest"/><use href="#backrest"/></g>
+</svg>
+
+<div class="response" aria-live="polite" aria-atomic="true"><span class="readout" aria-hidden="true">25°C</span><div><strong>Two people · Cooling</strong><p>With a starting point of 26°C, OCCA lowers the setting by one degree.</p></div></div>
+<noscript>With a 26°C starting point, the AC setting is 25°C for two people and 23°C for six.</noscript>
+</figure>
+</section>
+
+<section class="hardware">
+<div class="wrap duo">
+<div class="build" id="photograph">
+<div class="wall"><img src="occa-v2.jpg" width="960" height="1280" alt="Wall-mounted OCCA v2 prototype, with its camera lens, blue status display and power cable." loading="lazy"></div>
+<div class="photo-note">OCCA <span>Wall-mounted prototype</span></div>
+</div>
+<div class="text">
+<p class="eyebrow"><i></i>Inside the room</p>
+<h2>Keep your AC.<br>Change how it runs.</h2>
+<p>In a meeting room, the last person out often leaves the AC set for a crowd. OCCA mounts on the wall and takes over those remote-control adjustments without opening the AC or changing its wiring.</p>
+<dl>
+<div><dt>Camera</dt><dd>A Raspberry Pi Zero 2 W estimates the headcount from the camera’s wide-angle view.</dd></div>
+<div><dt>Sensor</dt><dd>A humidity sensor tells OCCA when the room needs drier air.</dd></div>
+<div><dt>Display</dt><dd>Check the headcount, humidity and requested AC setting at a glance, without an app.</dd></div>
+</dl>
+
+</div>
+</div>
+</section>
+
+<section id="business" aria-labelledby="business-title">
+<div class="wrap">
+<div class="plan">
+<div class="market">
+<p class="eyebrow"><i></i>For facilities teams</p>
+<h2 id="business-title">Mumbai offices<br><em>first.</em></h2>
+<p>A meeting ends early. The next one starts in an hour. For the office paying the bill, every gap like that is a reason to rethink how the AC runs.</p>
+<p>We’d start with meeting rooms and cabins in Mumbai offices. Coaching centres and gyms face similar gaps between classes.</p>
+</div>
+<ol class="route">
+<li><h3>Check the room</h3><p>We’d check the camera’s view, match the AC’s remote signals and confirm the unit responds from the mounting point.</p></li>
+<li><h3>Compare two weeks</h3><p>In a free pilot, we’d meter the same AC for a week with OCCA and a week without it, matching schedules and room conditions.</p></li>
+<li><h3>Decide room by room</h3><p>We’d show the facilities team what the difference means on their bill. If the savings justify the cost, we’d offer OCCA directly for more rooms.</p></li>
+</ol>
+</div>
+<div class="economics">
+<div><p class="eyebrow">Parts for one prototype</p><strong>₹3,514</strong></div>
+<div><h3>What that cost covers</h3><p>This is the cost of the listed parts. Assembly and installation are extra. We haven’t set a selling price or arranged a pilot.</p></div>
+<div><h3>What would an office save?</h3><p>We’d subtract OCCA’s own electricity use from the AC savings, then multiply the remaining kWh by the office tariff. Payback depends on actual use and the installed price.</p></div>
+</div>
+</div>
+</section>
+
+<section id="team" class="wrap">
+<div class="duo">
+<div class="text"><p class="eyebrow"><i></i>Our Conrad team</p><h2>Armaan Murthy<br><em>&amp;</em> Sarthak Sekhsaria</h2>
+<p>At a family gathering, Armaan noticed an empty room was still being cooled for a crowd.</p>
+<p>After talking to engineers at Blue Star, Armaan built OCCA and tested a simple idea. What if the AC could adjust itself every time the size of the group changed?</p>
+<p>We want shared spaces to use less electricity without replacing working ACs. For us, that means keeping camera images private and measuring savings on each office’s own meter.</p>
+</div>
+<div class="text validation"><p class="eyebrow"><i></i>Validation</p>
+<h2>What we’ve tested.</h2>
+<p>We ran two tests at Blue Star R&amp;D. Blue Star issued a signed validation letter, and the September test record documents AC electricity use with and without OCCA.</p>
+<a href="#results" class="record-link">Explore the metered result <span aria-hidden="true">↑</span></a>
+<p class="award"><svg width="26" height="30" viewBox="0 0 26 30" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="13" cy="18" r="9"/><path d="M8 10 3 2H10L14 9M12 6 15 2H23L18 10M10 18 12 20 16 16"/></svg>OCCA received Silver at the IRIS National Fair 2026.</p></div>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" aria-label="OCCA home" href="#top"><img alt="" width="31" height="31" src="mark.svg">OCCA</a>
+<span>Conrad Challenge 2026–27 <b>·</b> Energy &amp; Environment</span><a href="#top">Back to top</a></div></footer>
+</body></html>
