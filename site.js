@@ -43,20 +43,20 @@ document.addEventListener('keydown',e=>{
     menu.focus();
   }
 });
-// The displayed 26°C starting point is illustrative. Actual settings vary.
+// The example shows the current setpoint throughout, never an ambient reading.
 const buttons=all('.states button');
 const humidity=one('#humidity');
 const lab=one('#lab');
 const states=[
-  ['OFF','Empty room · AC off','After three minutes without anyone in the room, OCCA sends the off command.'],
-  ['25°C','Two people · Cooling','With a starting point of 26°C, OCCA lowers the setting by one degree.'],
-  ['23°C','Six people · Cooling','With the same 26°C starting point, OCCA lowers the setting by three degrees.']
+  ['OFF','Empty room · AC off','Three minutes have passed since the last person left.'],
+  ['25°C','Two people · Cooling','OCCA sets the AC for a smaller group. Try adding four people.'],
+  ['23°C','Six people · Cooling','OCCA lowers the setting by two degrees for the larger group.']
 ];
 function updateRoom(i) {
   const high=humidity.getAttribute('aria-pressed')==='true';
   const dry=high && i!==0;
   const [display,title,detail]=dry ?
-    ['DRY', (i===1?'Two':'Six')+' people · Dry mode','Humidity has stayed at or above 65% for ten minutes. OCCA asks the AC to remove moisture.'] : states[i];
+    ['DRY', (i===1?'Two':'Six')+' people · Dry mode','After ten minutes at 65% humidity or higher, OCCA selects DRY mode.'] : states[i];
   buttons.forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
   lab.dataset.state=i;
   lab.dataset.mode=dry?'dry':i===0?'off':'cool';
@@ -64,7 +64,7 @@ function updateRoom(i) {
   one('.readout').textContent=display;
   one('.response strong').textContent=title;
   one('.response p').textContent=detail;
-  one('.readout').setAttribute('aria-hidden',String(dry || !i));
+
 }
 buttons.forEach((button,i)=>button.onclick=()=>updateRoom(i));
 humidity.onclick=()=>{

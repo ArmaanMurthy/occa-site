@@ -199,16 +199,24 @@ export function start(canvas,context,software){
     });
     const center=mobile?top+limit+(innerHeight-top-limit)/2:top+limit/2;
     const stop=mobile?Math.min(center,top+limit+beats[0].offsetHeight/2):center;
-    const scroll=centers[1]>stop?(stop-centers[0])/(centers[1]-centers[0]):1+(stop-centers[1])/(centers[2]-centers[1]);
+    // On a phone the headline scrolls away before the model begins to turn.
+    const anchors=beats.map(el=>el.getBoundingClientRect().top);
+    const lensStart=top+limit;
+    const scroll=mobile ? (anchors[1]>lensStart ?
+      (lensStart-anchors[0])/Math.max(1,anchors[1]-anchors[0]) :
+      1+(lensStart-anchors[1])/Math.max(1,anchors[2]-anchors[1])) :
+      centers[1]>stop ? (stop-centers[0])/(centers[1]-centers[0]) :
+      1+(stop-centers[1])/(centers[2]-centers[1]);
     const pos=Math.max(0,Math.min(2,scroll)), i=pos>=1?1:0;
-    const t=eased((pos-i-.035)/.88);
+    // Gently settle the product near each chapter without moving the page.
+    const t=eased((pos-i-.13)/.74);
     const a=shots[i],b=shots[i+1];
     const opening=1-eased((now-began)/1100);
     const arc=Math.sin(t*Math.PI);
     const aim=a.target.map((n,j)=>mix(n,b.target[j],t));
     const angle=a.angle.map((n,j)=>mix(n,b.angle[j],t));
     const exit=eased((scroll-2.01)*1.95);
-    const framing=mix(a.width,b.width,t)+arc*1.1+opening*1.2+exit*4.1;
+    const framing=mix(a.width,b.width,t)+arc*1.1+opening*1.2+exit*4.1+(mobile ? .8*eased(pos) : 0);
     const field=Math.max(framing/camera.aspect, mix(6.75,4.88,eased(pos))+arc*.7);
     if(mobile)aim[1]-=.25*eased(pos)*(1-eased(pos-1));
     camera.position.z=field/(2*Math.tan(camera.fov*Math.PI/360));
@@ -223,7 +231,7 @@ export function start(canvas,context,software){
     }
     beats.forEach((el,j)=>{
       const distance=Math.abs(scroll-j);
-      const opacity=mobile?1:1-eased((distance-.45)/.38);
+      const opacity=mobile?1:1-.45*eased((distance-.55)/.34);
       el.style.setProperty('--copy-opacity',j===2&&scroll>2?1:opacity);
     });
     viewer.style.setProperty('--spread',1+pos*.18+arc*.08);

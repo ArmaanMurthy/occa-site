@@ -19,13 +19,16 @@
 <a class="brand" href="#top" aria-label="OCCA home"><img alt="" width="36" height="36" src="mark.svg">OCCA</a>
 <button id="menu" class="interactive" aria-expanded="false" aria-controls="nav">Menu<span></span></button>
 <nav id="nav" aria-label="Main">
-<a href="#prototype">Product</a><a href="#results">Testing</a><a href="#demo">How it works</a><a href="#business">For offices</a><a href="#team">Team</a>
+<a href="#why">Why OCCA</a><a href="#demo">How it works</a><a href="#results">Testing</a><a href="#business">Business</a><a href="#team">Our story</a>
 </nav>
 <div class="challenge"><span>Conrad Challenge</span> <b>2026–27</b></div>
 </div>
 </header>
 <main id="main">
 <section id="prototype" aria-label="OCCA v2 prototype">
+<div class="mobile-intro wrap"><p class="eyebrow"><i></i>Occupancy-Controlled Cooling Automation</p>
+<h1>Cooling that<br><em>counts.</em></h1>
+</div>
 <div class="pin">
 <figure class="viewer">
 <div id="aura" aria-hidden="true"><div class="halo"></div><div class="halo"></div><div class="halo"></div></div>
@@ -60,59 +63,51 @@
 <div class="copy">
 <p class="eyebrow"><i></i>Wide-angle camera</p>
 <h2>How many people<br>are <em>still here?</em></h2>
-<p class="lead">Six people start a meeting. Four leave early. OCCA uses a wide-angle camera to count the two who stay and adjust the cooling for them.</p>
-<div class="aside"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 12V3H11M25 3H34V12M34 24V33H25M11 33H2V24"/><circle cx="18" cy="14" r="5"/><path d="M9 28Q10 20 18 20T27 28"/></svg><span>OCCA processes images on the device without saving them. No internet connection required.</span></div>
+<p class="lead">Six people start a meeting. Four leave early. The room is still occupied, but a wide-angle camera lets OCCA count the two who stay.</p>
+<div class="aside"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 12V3H11M25 3H34V12M34 24V33H25M11 33H2V24"/><circle cx="18" cy="14" r="5"/><path d="M9 28Q10 20 18 20T27 28"/></svg><span>OCCA counts people on the device. It saves no images and works offline.</span></div>
 </div>
 </div>
 <div class="beat" id="infrared">
 <div class="copy">
 <p class="eyebrow"><i></i>Infrared emitters</p>
 <h2>Two LEDs.<br><em>One command.</em></h2>
-<p class="lead">As people arrive, OCCA lowers the temperature setting. As they leave, it raises it again. Two infrared LEDs send each change to your AC just like a remote.</p>
+<p class="lead">OCCA lowers the temperature setting as the room fills and raises it as people leave. Two infrared LEDs send each change just like your AC remote.</p>
 <div class="aside"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 10H34V25H2ZM6 20H30M9 29L6 33M18 29V34M27 29L30 33M26 15H29"/></svg><span>The existing AC stays in place. No rewiring or replacement.</span></div>
-<a href="#results" class="primary">See the test results</a>
+<a href="#why" class="more">Why OCCA <span aria-hidden="true">↓</span></a>
 </div>
 </div>
 </div>
 </section>
-<section id="results" aria-labelledby="test-title">
-<div class="wrap">
-<p class="eyebrow"><i></i>Test results</p>
-<h2 id="test-title">Two tests at Blue Star R&amp;D.</h2>
-<article class="finding" aria-label="Metered comparison on 24 September 2026">
-<div><p class="number">36.4<span>%</span></p>
-<p class="basis">less AC electricity in one metered comparison</p></div>
-<div class="context">
-<p class="stamp"><time datetime="2026-09-24">24 Sep 2026</time> <span>4 hours per run</span></p>
-<h3>Where did the savings come from?</h3>
-<p>The AC used <strong>1.74 kWh less</strong> with OCCA. Most of that difference came from the time the room sat empty, when OCCA switched the AC off.</p>
-</div></article>
-<details id="method"><summary>How we measured the difference</summary>
-<div class="records">
-<div><h3>Same room, same schedule</h3>
-<p>We repeated the same pattern of people entering and leaving in two consecutive four-hour runs at different times of day. We used one 1.5-ton inverter AC.</p></div>
-<div><h3>Both runs metered</h3>
-<p>Blue Star’s test record shows 4.78 kWh at a fixed 23°C and 3.04 kWh with OCCA. Dividing the 1.74 kWh difference by 4.78 kWh gives 36.4%.</p></div>
-<div><h3>What the number covers</h3>
-<p>The result covers AC electricity only, before OCCA’s own power use. This test didn’t isolate the effect of headcount adjustments or measure comfort. Savings will vary by room and usage.</p></div>
+<section id="why" class="wrap why" aria-labelledby="why-title">
+<div class="text">
+<p class="eyebrow"><i></i>Why OCCA</p>
+<h2 id="why-title">Keep your AC.<br><em>Cut the waste.</em></h2>
+<p>When a class ends or a meeting finishes early, the AC can keep running for people who’ve already left. OCCA adjusts the cooling as the group shrinks, even when nobody reaches for the remote.</p>
 </div>
-</details>
+<div class="build" id="photograph">
+<div class="wall"><img src="occa-v2.jpg" width="960" height="1280" alt="Wall-mounted OCCA v2 prototype, with its camera lens, blue status display and power cable." loading="lazy"></div>
+<div class="photo-note">OCCA <span>Wall-mounted prototype</span></div>
 </div>
-</section>
 
+<dl class="benefits">
+<div><dt>Less wasted cooling</dt><dd>After three minutes with nobody in the room, OCCA switches the AC off.</dd></div>
+<div><dt>Privacy built in</dt><dd>A Raspberry Pi counts people locally without saving images or needing Wi-Fi.</dd></div>
+<div><dt>Keep what works</dt><dd>OCCA mounts on the wall. The AC stays in place, with its wiring untouched.</dd></div>
+</dl>
+</section>
 <section id="demo" class="wrap duo" aria-labelledby="demo-title">
 <div class="text">
 <p class="eyebrow"><i></i>How it works</p>
 <h2 id="demo-title">One room.<br>Different crowds.</h2>
-<p>OCCA lowers the AC temperature setting as more people arrive, switches to DRY mode if humidity stays high, and turns the AC off when the room stays empty.</p>
+<p>Change the headcount to see how OCCA responds. More people get a cooler setting. High humidity triggers DRY mode, and an empty room gets a three-minute delay before shutoff.</p>
 <ol class="process">
-<li><strong>Change the headcount.</strong> Try two people, then six. Watch the AC setting drop by two degrees as four more people join.</li>
-<li><strong>Raise the humidity.</strong> At 65% relative humidity or higher for ten minutes, OCCA switches to DRY mode.</li>
-<li><strong>Empty the room.</strong> OCCA waits three minutes before switching off, so a quick break won’t interrupt cooling.</li>
+<li><strong>More people, more cooling.</strong> OCCA lowers the temperature setting in steps as the room fills.</li>
+<li><strong>Humid air.</strong> If relative humidity stays at or above 65% for ten minutes, OCCA switches to DRY mode.</li>
+<li><strong>Empty room.</strong> A three-minute delay keeps the AC running during a quick break.</li>
 </ol>
 </div>
 <figure id="lab" data-state="1">
-<figcaption><span>Who’s in the room?</span><small>Example settings</small></figcaption>
+<figcaption><span>Who’s in the room?</span><small>Example</small></figcaption>
 <div class="states interactive" role="group" aria-label="Room occupancy"><button aria-pressed="false">Empty</button><button aria-pressed="true">2 people</button><button aria-pressed="false">6 people</button></div>
 <button id="humidity" class="interactive" type="button" aria-pressed="false"><svg aria-hidden="true" width="16" height="20" viewBox="0 0 16 20"><path d="M8 2C6 5 2 9 2 12a6 6 0 0 0 12 0C14 9 10 5 8 2Z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>High humidity<span aria-hidden="true"></span></button>
 <svg id="room" viewBox="0 0 580 375" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -174,65 +169,82 @@
 <g transform="translate(279 306)"><use href="#chair"/><use class="people extra" href="#guest"/><use href="#backrest"/></g>
 </svg>
 
-<div class="response" aria-live="polite" aria-atomic="true"><span class="readout" aria-hidden="true">25°C</span><div><strong>Two people · Cooling</strong><p>With a starting point of 26°C, OCCA lowers the setting by one degree.</p></div></div>
-<noscript>With a 26°C starting point, the AC setting is 25°C for two people and 23°C for six.</noscript>
+<div class="response" aria-live="polite" aria-atomic="true"><span class="readout">25°C</span><div><strong>Two people · Cooling</strong><p>OCCA sets the AC for a smaller group. Try adding four people.</p></div></div>
+<noscript>The example uses 25°C for two people and 23°C for six.</noscript>
 </figure>
 </section>
+<section id="results" aria-labelledby="test-title">
+<div class="wrap">
+<p class="eyebrow"><i></i>Test results</p>
+<h2 id="test-title">Two tests at Blue Star R&amp;D.</h2>
+<article class="finding" aria-label="Metered comparison on 24 September 2026">
+<div><p class="number">36.4<span>%</span></p>
+<p class="basis">less AC electricity in one metered comparison</p></div>
+<div class="context">
+<p class="stamp"><time datetime="2026-09-24">24 Sep 2026</time> <span>4 hours per run</span></p>
+<h3>Where did the savings come from?</h3>
+<p>The AC used <strong>1.74 kWh less</strong> with OCCA. Most of that difference came from the time the room sat empty, when OCCA switched the AC off.</p>
+</div></article>
+<details id="method"><summary>How we measured the difference</summary>
+<div class="records">
+<div><h3>Same room, same schedule</h3>
+<p>We repeated the same pattern of people entering and leaving in two consecutive four-hour runs at different times of day. We used one 1.5-ton inverter AC.</p></div>
+<div><h3>Both runs metered</h3>
+<p>Blue Star’s test record shows 4.78 kWh at a fixed 23°C and 3.04 kWh with OCCA. Dividing the 1.74 kWh difference by 4.78 kWh gives 36.4%.</p></div>
+<div><h3>What the number covers</h3>
+<p>The result covers AC electricity only, before OCCA’s own power use. This test didn’t isolate the effect of headcount adjustments or measure comfort. Savings will vary by room and usage.</p></div>
+</div>
+</details>
+</div>
+</section>
 
-<section class="hardware">
-<div class="wrap duo">
-<div class="build" id="photograph">
-<div class="wall"><img src="occa-v2.jpg" width="960" height="1280" alt="Wall-mounted OCCA v2 prototype, with its camera lens, blue status display and power cable." loading="lazy"></div>
-<div class="photo-note">OCCA <span>Wall-mounted prototype</span></div>
+
+<section id="impact" class="wrap impact" aria-labelledby="impact-title">
+<div>
+<p class="eyebrow"><i></i>Environmental impact</p>
+<h2 id="impact-title">The hour between classes.</h2>
 </div>
 <div class="text">
-<p class="eyebrow"><i></i>Inside the room</p>
-<h2>Keep your AC.<br>Change how it runs.</h2>
-<p>In a meeting room, the last person out often leaves the AC set for a crowd. OCCA mounts on the wall and takes over those remote-control adjustments without opening the AC or changing its wiring.</p>
-<dl>
-<div><dt>Camera</dt><dd>A Raspberry Pi Zero 2 W estimates the headcount from the camera’s wide-angle view.</dd></div>
-<div><dt>Sensor</dt><dd>A humidity sensor tells OCCA when the room needs drier air.</dd></div>
-<div><dt>Display</dt><dd>Check the headcount, humidity and requested AC setting at a glance, without an app.</dd></div>
-</dl>
-
-</div>
+<p>Picture a coaching centre on a hot afternoon. The last student leaves at four. The next class starts at five. For most of that hour, a running AC would be cooling an empty room.</p>
+<p>Those gaps are where we see the biggest opportunity to cut electricity use. By adapting ACs already on the wall, we can tackle wasted electricity while keeping working equipment in use.</p>
 </div>
 </section>
-
-<section id="business" aria-labelledby="business-title">
-<div class="wrap">
-<div class="plan">
-<div class="market">
-<p class="eyebrow"><i></i>For facilities teams</p>
-<h2 id="business-title">Mumbai offices<br><em>first.</em></h2>
-<p>A meeting ends early. The next one starts in an hour. For the office paying the bill, every gap like that is a reason to rethink how the AC runs.</p>
-<p>We’d start with meeting rooms and cabins in Mumbai offices. Coaching centres and gyms face similar gaps between classes.</p>
+<section id="business" class="wrap plan" aria-labelledby="business-title">
+<div class="market text">
+<p class="eyebrow"><i></i>Business</p>
+<h2 id="business-title">Where OCCA fits.</h2>
+<p>Start with a room that fills and empties several times a day. The people paying its electricity bill need to know how much of that bill they could avoid.</p>
+<p>We’d begin with meeting rooms and cabins in Mumbai offices, then approach coaching centres, gyms and schools.</p>
+<p class="price"><span>Selling price</span> To be confirmed</p>
 </div>
+<div>
+<h3 class="route-title">Our proposed rollout</h3>
 <ol class="route">
-<li><h3>Check the room</h3><p>We’d check the camera’s view, match the AC’s remote signals and confirm the unit responds from the mounting point.</p></li>
-<li><h3>Compare two weeks</h3><p>In a free pilot, we’d meter the same AC for a week with OCCA and a week without it, matching schedules and room conditions.</p></li>
-<li><h3>Decide room by room</h3><p>We’d show the facilities team what the difference means on their bill. If the savings justify the cost, we’d offer OCCA directly for more rooms.</p></li>
+<li><h4>Test one room</h4><p>Check the camera’s view and the AC’s response to infrared. In a free pilot, meter the same AC for a week with OCCA and a week without, under similar conditions.</p></li>
+<li><h4>Show the bill impact</h4><p>Subtract the electricity OCCA uses from the AC savings, then multiply the remaining kilowatt-hours by the site’s tariff.</p></li>
+<li><h4>Expand room by room</h4><p>If the savings justify the installed cost, offer units directly for more rooms at that site. Use the results to reach similar sites.</p></li>
+<li><h4>Reach more buildings</h4><p>Explore working with AC dealers and service technicians who could fit OCCA during a routine visit.</p></li>
 </ol>
-</div>
-<div class="economics">
-<div><p class="eyebrow">Parts for one prototype</p><strong>₹3,514</strong></div>
-<div><h3>What that cost covers</h3><p>This is the cost of the listed parts. Assembly and installation are extra. We haven’t set a selling price or arranged a pilot.</p></div>
-<div><h3>What would an office save?</h3><p>We’d subtract OCCA’s own electricity use from the AC savings, then multiply the remaining kWh by the office tariff. Payback depends on actual use and the installed price.</p></div>
-</div>
+<p class="status">No pilot site or sales partnership has been confirmed.</p>
 </div>
 </section>
 
-<section id="team" class="wrap">
-<div class="duo">
-<div class="text"><p class="eyebrow"><i></i>Our Conrad team</p><h2>Armaan Murthy<br><em>&amp;</em> Sarthak Sekhsaria</h2>
-<p>At a family gathering, Armaan noticed an empty room was still being cooled for a crowd.</p>
-<p>After talking to engineers at Blue Star, Armaan built OCCA and tested a simple idea. What if the AC could adjust itself every time the size of the group changed?</p>
-<p>We want shared spaces to use less electricity without replacing working ACs. For us, that means keeping camera images private and measuring savings on each office’s own meter.</p>
+<section id="team" class="wrap team" aria-labelledby="story-title">
+<div class="story text">
+<p class="eyebrow"><i></i>Our story</p>
+<h2 id="story-title">The room emptied.<br><em>The AC kept going.</em></h2>
+<p>At a family gathering, Armaan noticed the AC struggling to cool a packed room. Hours later, the guests had gone. The AC was still running at the same setting.</p>
+<p>That evening left us with a question. If the number of people in a room changes, why should the cooling stay the same?</p>
+<p>Conversations with engineers at Blue Star helped turn that question into a working device. An early sensor could tell whether someone was there. We needed to know how many people stayed behind, so Armaan tried a camera that could count them on the device.</p>
+<p>We want cooling in shared spaces to adapt as naturally as people come and go. That means using less electricity, respecting the privacy of everyone in the room and measuring the difference before we ask anyone to buy.</p>
 </div>
-<div class="text validation"><p class="eyebrow"><i></i>Validation</p>
-<h2>What we’ve tested.</h2>
-<p>We ran two tests at Blue Star R&amp;D. Blue Star issued a signed validation letter, and the September test record documents AC electricity use with and without OCCA.</p>
-<a href="#results" class="record-link">Explore the metered result <span aria-hidden="true">↑</span></a>
+<div class="people-list">
+<h3>Meet the team</h3>
+<article><span aria-hidden="true">AM</span><div><h4>Armaan Murthy</h4><p>Armaan designed the hardware, wrote the control software and ran both electricity tests.</p></div></article>
+<article><span aria-hidden="true">SS</span><div><h4>Sarthak Sekhsaria</h4><p>Conrad team member. Profile coming soon.</p></div></article>
+<div class="validation text"><p class="eyebrow"><i></i>Validation</p>
+<p>We ran two tests at Blue Star R&amp;D. Blue Star documented the results in a signed validation letter.</p>
+<a href="#results" class="record-link">See the metered comparison <span aria-hidden="true">↑</span></a>
 <p class="award"><svg width="26" height="30" viewBox="0 0 26 30" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="13" cy="18" r="9"/><path d="M8 10 3 2H10L14 9M12 6 15 2H23L18 10M10 18 12 20 16 16"/></svg>OCCA received Silver at the IRIS National Fair 2026.</p></div>
 </div>
 </section>
