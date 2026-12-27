@@ -9,7 +9,7 @@
 <meta name="description" content="OCCA adjusts your AC to the number of people in the room and the humidity. Explore the tests, price and planned pilot.">
 <link rel="icon" href="mark.svg">
 <link rel="preload" href="manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=6b2fbae2a">
+<link rel="stylesheet" href="style.css?v=1839bafed">
 <script defer src="site.js"></script>
 </head>
 <body id="top">
@@ -25,8 +25,7 @@
 </header>
 <main id="main">
 <section id="prototype" aria-label="OCCA v2 prototype">
-<div class="mobile-intro wrap"><p class="eyebrow"><i></i>Occupancy-Controlled Cooling Automation</p>
-<h1>Cooling that<br><em>counts.</em></h1>
+<div class="mobile-intro wrap"><h1>Cooling that<br><em>counts.</em></h1>
 </div>
 <div class="pin">
 <figure class="viewer">
@@ -39,7 +38,7 @@
 </div>
 <figcaption><span>OCCA</span><span id="medium">Prototype photograph</span></figcaption>
 <div class="chapters" role="group" aria-label="Explore the prototype">
-<a href="#prototype" aria-current="step">Overview</a>
+<a href="#prototype" aria-current="step">OCCA</a>
 <a href="#camera">Camera</a>
 <a href="#infrared">Infrared</a>
 </div>
@@ -48,39 +47,30 @@
 <div class="wrap narrative">
 <div class="beat" id="overview">
 <div class="copy">
-<p class="eyebrow"><i></i>Occupancy-Controlled Cooling Automation</p>
 <h1>Cooling that<br><em>counts.</em></h1>
-<p class="lead">People leave. The AC keeps running up your bill. OCCA adjusts cooling as the room fills and empties.</p>
+<p class="lead">OCCA counts people and adjusts your AC to waste less electricity.</p>
 <div class="actions">
-<a class="primary" href="#results">See the results</a>
-<a class="secondary" href="#lab"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path fill="currentColor" d="M10 7.8 16.6 12 10 16.2Z"/></svg>Try the demo</a>
+<a class="primary" href="#lab">Try the demo <span aria-hidden="true">↓</span></a>
 </div>
-<a href="#results" class="glance"><strong>36.4%</strong><span>less AC electricity in one metered v1 test<small>1.74 kWh saved in four hours · Blue Star R&amp;D</small></span></a>
 </div>
 </div>
 <div class="beat" id="camera">
 <div class="copy">
-<p class="eyebrow"><i></i>Wide-angle camera</p>
-<h2>How many people<br>are <em>still here?</em></h2>
-<p class="lead">Six people start a meeting. Four leave early. A motion sensor can still detect movement. OCCA’s wide-angle camera counts the two who stay.</p>
-<div class="aside"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 12V3H11M25 3H34V12M34 24V33H25M11 33H2V24"/><circle cx="18" cy="14" r="5"/><path d="M9 28Q10 20 18 20T27 28"/></svg><span>OCCA processes images on the device. It stores no images and needs no internet connection.</span></div>
+<h2>A private<br><em>headcount.</em></h2>
+<p class="lead">OCCA processes images locally. No internet needed. No images saved.</p>
 </div>
 </div>
 <div class="beat" id="infrared">
 <div class="copy">
-<p class="eyebrow"><i></i>Infrared emitters</p>
-<h2>Two LEDs.<br><em>One command.</em></h2>
-<p class="lead">OCCA lowers the temperature setting as the room fills and raises it as people leave. Two infrared LEDs send each change just like your AC remote.</p>
-<div class="aside"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 10H34V25H2ZM6 20H30M9 29L6 33M18 29V34M27 29L30 33M26 15H29"/></svg><span>Keep your existing AC. No rewiring or replacement. Tested so far only on a Blue Star AC.</span></div>
-<a href="#why" class="more">Why OCCA <span aria-hidden="true">↓</span></a>
+<h2>It works like<br><em>your remote.</em></h2>
+<p class="lead">Infrared signals adjust your AC as people come and go. No rewiring.</p>
 </div>
 </div>
 </div>
 </section>
 <section id="why" class="wrap why" aria-labelledby="why-title">
 <div class="text" id="impact">
-<p class="eyebrow"><i></i>Why OCCA · Environmental impact</p>
-<h2 id="why-title">A full class.<br><em>Then just two.</em></h2>
+<h2 id="why-title">A full gym class.<br><em>Then just two.</em></h2>
 <p>When a gym class ends, two people stay to stretch. Keeping the AC at the setting for a packed studio can waste electricity long before the room is empty.</p>
 <p>Cutting that waste can lower your bill and reduce the emissions from generating electricity.</p>
 </div>
@@ -97,9 +87,8 @@
 </section>
 <section id="demo" class="wrap duo" aria-labelledby="demo-title">
 <div class="text">
-<p class="eyebrow"><i></i>How it works</p>
 <h2 id="demo-title">One room.<br>Different crowds.</h2>
-<p>Try changing the headcount or humidity. OCCA lowers the AC setting as more people arrive, switches to DRY in sustained high humidity and turns the AC off after three minutes in an empty room.</p>
+<p>Try changing the headcount or humidity to see what OCCA sends to your AC.</p>
 <ol class="process">
 <li><strong>More people, more cooling.</strong> OCCA lowers the temperature setting in steps as the room fills.</li>
 <li><strong>Humid air.</strong> If relative humidity stays at or above 65% for ten minutes, OCCA switches to DRY mode.</li>
@@ -175,7 +164,6 @@
 </section>
 <section id="results" aria-labelledby="test-title">
 <div class="wrap">
-<p class="eyebrow"><i></i>Testing &amp; validation</p>
 <h2 id="test-title">Two tests at Blue Star R&amp;D.</h2>
 <div class="finding">
 <p class="number">36.4<span>%</span></p>
@@ -200,8 +188,8 @@
 
 <section id="business" class="wrap plan" aria-labelledby="business-title">
 <div class="market">
-<p class="eyebrow"><i></i>Price &amp; savings</p>
-<h2 id="business-title">Could OCCA pay for itself?</h2>
+<h2 id="business-title">Meet OCCA.</h2>
+<p class="description">An add-on for your existing AC. Tested so far on a Blue Star unit.</p>
 <p class="cost"><strong>₹5,999</strong> per unit before GST</p>
 <p class="payback">You could earn that back through lower electricity bills in <strong>1–2 years.</strong></p>
 <p class="terms">Estimate for frequently used ACs in offices and gyms. Payback varies with occupancy, running hours and your electricity tariff.</p>
@@ -213,7 +201,6 @@
 </section>
 <section id="pilot" class="wrap pilot" aria-labelledby="pilot-title">
 <div>
-<p class="eyebrow"><i></i>Planned free pilot</p>
 <h2 id="pilot-title">What could you save in your space?</h2>
 </div>
 <div class="text">
@@ -243,5 +230,5 @@
 </section>
 </main>
 <footer><div class="wrap"><a class="brand" aria-label="OCCA home" href="#top"><img alt="" width="31" height="31" src="mark.svg">OCCA</a>
-<span>Conrad Challenge 2026–27 <b>·</b> Energy &amp; Environment</span><a href="#top">Back to top</a></div></footer>
+<span>Occupancy-Controlled Cooling Automation <b>·</b> Conrad Challenge 2026–27 <b>·</b> Energy &amp; Environment</span><a href="#top">Back to top</a></div></footer>
 </body></html>

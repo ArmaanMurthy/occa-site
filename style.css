@@ -431,3 +431,22 @@ main>section.wrap p:not(.eyebrow){text-wrap:pretty}
  .basis{max-width:15rem}
  .pilot{gap:1rem}
 }
+
+/* Shorter product tour */
+.viewer figcaption{display:none}
+.copy .lead{font-size:clamp(1.32rem,1.88vw,1.9rem);line-height:1.36;letter-spacing:-.028em;max-width:19em}
+.copy .primary span{padding-left:.65rem}
+.description{color:var(--muted);font-size:clamp(1.06rem,1.48vw,1.4rem);line-height:1.5;letter-spacing:-.02em;max-width:27em}
+main>section.wrap:not(#team) h2,#results h2{margin-top:0}
+@media(min-width:761px){
+ #prototype{--step:clamp(26rem,65svh,44rem)}
+ .copy h2{font-size:clamp(3rem,5.8vw,6.05rem);margin-top:0}
+}
+@media(max-width:760px) and (min-height:481px),(max-width:760px) and (orientation:portrait){
+ #overview .lead,.copy .lead{font-size:clamp(1.18rem,5.25vw,1.48rem);line-height:1.38;max-width:100%}
+ #overview .copy{padding-block:1.2rem 3rem}
+ .copy h2{margin-top:0;font-size:clamp(2.4rem,11vw,3.4rem)}
+ .beat+.beat .copy{padding-block:3rem}
+ .copy .actions{margin-top:1.3rem}
+ .mobile-intro{padding-top:2.5rem}
+}
