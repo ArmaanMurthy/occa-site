@@ -450,3 +450,27 @@ main>section.wrap:not(#team) h2,#results h2{margin-top:0}
  .copy .actions{margin-top:1.3rem}
  .mobile-intro{padding-top:2.5rem}
 }
+
+/* Original letters and award images */
+#results .to-records{margin:1.1rem 0 0}
+.records .papers,.records .honour{display:grid;gap:clamp(1.25rem,2.6vw,3rem);align-items:start;grid-template-columns:1.1fr 1fr 1fr}
+.records .honour{grid-template-columns:1.1fr .69fr 1.31fr;margin-top:calc(var(--space)*.72);padding-top:calc(var(--space)*.72);border-top:1px solid var(--line)}
+.records .text{padding-right:1vw}
+main #evidence h2{margin:0 0 .45em;font-size:clamp(2.05rem,3.5vw,3.7rem)}
+.scan{display:block;min-width:0;border-radius:.65rem;color:var(--green)}
+.scan img{width:100%;height:auto;display:block;border-radius:.65rem;box-shadow:0 0 0 1px var(--line),0 6px 20px #10292a0a}
+.scan span{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.72rem;font-size:clamp(.9rem,1.18vw,1.08rem);font-weight:720;letter-spacing:-.02em}
+.scan b{font-size:1.32rem;line-height:1}
+.scan:hover span{text-decoration:underline;text-underline-offset:.22em}
+@media(max-width:1000px){
+ .records .papers{grid-template-columns:1fr 1fr}
+ .records .honour{grid-template-columns:1fr 1.9fr}
+ .records .text{grid-column:1/-1;max-width:42rem}
+ .records .record-link{margin-bottom:0}
+}
+@media(max-width:760px){
+ .records .papers,.records .honour{grid-template-columns:minmax(0,1fr);gap:1.8rem}
+ .records .honour{margin-top:3rem;padding-top:3rem}
+ .records .text{padding:0}
+ .scan span{font-size:.97rem}
+}
